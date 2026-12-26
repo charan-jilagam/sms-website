@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vidyora.onrender.com/sitemap.xml
