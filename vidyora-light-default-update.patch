@@ -1,0 +1,138 @@
+From f1d68f1c134f5f44e76c5c961b195d656f8d0402 Mon Sep 17 00:00:00 2001
+From: Vidyora Web <vidyora.sms@gmail.com>
+Date: Sun, 27 Dec 2026 01:26:34 +0530
+Subject: [PATCH] Light mode is the default; dark mode only when the visitor
+ chooses it
+
+---
+ 404.html                                        | 2 +-
+ book-demo.html                                  | 2 +-
+ how-school-management-system-works.html         | 2 +-
+ index.html                                      | 2 +-
+ privacy.html                                    | 2 +-
+ school-bus-fleet-management.html                | 2 +-
+ school-erp-for-principals-teachers-parents.html | 2 +-
+ school-erp-screens.html                         | 2 +-
+ school-management-system-features.html          | 2 +-
+ 9 files changed, 9 insertions(+), 9 deletions(-)
+
+diff --git a/404.html b/404.html
+index 24e2d25..6f2877b 100644
+--- a/404.html
++++ b/404.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/404.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Page not found | Vidyora"><meta name="twitter:description" content="Page not found."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/book-demo.html b/book-demo.html
+index 77dd0b0..caf9188 100644
+--- a/book-demo.html
++++ b/book-demo.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/book-demo.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Book a Free School ERP Demo | Vidyora School Management System | Call 85200 39759"><meta name="twitter:description" content="Book a free demo of Vidyora school management system. Call or WhatsApp +91 85200 39759 or e-mail vidyora.sms@gmail.com. Get a quote for your school or group."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/how-school-management-system-works.html b/how-school-management-system-works.html
+index 259eead..a19a725 100644
+--- a/how-school-management-system-works.html
++++ b/how-school-management-system-works.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/how-school-management-system-works.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How a School Management System Works: Admission, Fees, Attendance | Vidyora"><meta name="twitter:description" content="A plain-English walkthrough of the Vidyora school ERP: online admission, fee collection and receipts, daily attendance and homework, and live school bus tracking."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/index.html b/index.html
+index ed40ff6..178993d 100644
+--- a/index.html
++++ b/index.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Vidyora | School Management System &amp; School ERP Software for India"><meta name="twitter:description" content="Vidyora is a school management system and school ERP with online admissions, fee management, attendance, exams, HR payroll, parent app and school bus fleet tracking. Book a free demo."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/privacy.html b/privacy.html
+index 54408b9..73fd108 100644
+--- a/privacy.html
++++ b/privacy.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/privacy.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Privacy policy | Vidyora School Management System"><meta name="twitter:description" content="How the Vidyora website handles your information."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/school-bus-fleet-management.html b/school-bus-fleet-management.html
+index 18b687b..b6dc32e 100644
+--- a/school-bus-fleet-management.html
++++ b/school-bus-fleet-management.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/school-bus-fleet-management.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="School Bus Fleet Management &amp; Live Bus Tracking Software | Vidyora School ERP"><meta name="twitter:description" content="School bus fleet management software: routes, vehicles, drivers, students per stop, live bus tracking for parents and a fleet map for the office. Part of Vidyora school ERP."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/school-erp-for-principals-teachers-parents.html b/school-erp-for-principals-teachers-parents.html
+index 026d365..7902d63 100644
+--- a/school-erp-for-principals-teachers-parents.html
++++ b/school-erp-for-principals-teachers-parents.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/school-erp-for-principals-teachers-parents.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="School ERP for Principals, Teachers, Parents, Accountants &amp; Drivers | Vidyora"><meta name="twitter:description" content="See how principals, directors, class teachers, accountants, parents, students and bus drivers use Vidyora school management system, with role-based access and mobile screens."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/school-erp-screens.html b/school-erp-screens.html
+index 0766a67..994476f 100644
+--- a/school-erp-screens.html
++++ b/school-erp-screens.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/school-erp-screens.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="School ERP Screenshots: Web &amp; Mobile School Management System | Vidyora"><meta name="twitter:description" content="See real screens of the Vidyora school management system: principal dashboard, fee desk, timetable, HR payroll, ID cards, parent app, teacher app and school bus tracking."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+diff --git a/school-management-system-features.html b/school-management-system-features.html
+index 045b31f..e49a579 100644
+--- a/school-management-system-features.html
++++ b/school-management-system-features.html
+@@ -6,7 +6,7 @@
+ <meta property="og:url" content="https://vidyora.onrender.com/school-management-system-features.html"><meta property="og:image" content="https://vidyora.onrender.com/assets/brand/og-image.png"><meta property="og:locale" content="en_IN">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="School ERP Features: Admissions, Fees, Attendance, Exams, Payroll | Vidyora"><meta name="twitter:description" content="Explore the features of Vidyora school management system: online admissions, fee management, attendance, exams, timetable, HR payroll, school bus fleet tracking and parent communication."><meta name="twitter:image" content="https://vidyora.onrender.com/assets/brand/og-image.png">
+ <link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/vidyora-icon.png">
+-<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
++<script>(function(){try{var t=localStorage.getItem('vidyora-theme');if(!t){t='light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+ <link rel="stylesheet" href="assets/css/site.css">
+-- 
+2.43.0
+
